@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Hunters — Студия разработки Mobile и XR игр</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="logo-icon"><span>DH</span></div>
+    <div class="logo-text">Digital<br><small>Hunters</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" class="active">Главная</a></li>
+    <li><a href="#">О нас</a></li>
+    <li><a href="#projects">Проекты</a></li>
+    <li><a href="#">Услуги</a></li>
+    <li><a href="#footer-cta">Контакты</a></li>
+  </ul>
+  <a href="#footer-cta" class="btn btn-outline">
+    Связаться с нами
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+  </a>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero" class="grid-bg">
+  <div class="hero-scanline"></div>
+  <div class="hero-inner">
+
+    <div class="hero-content">
+      <div class="hero-label">Мы создаем</div>
+      <h1 class="hero-title">
+        <span class="line1">DIGITAL</span>
+        <span class="line2">HUNTERS</span>
+      </h1>
+      <div class="hero-subtitle">Студия разработки<br>Mobile и XR игр</div>
+      <p class="hero-desc">Создаем уникальные мобильные и XR игры с захватывающим геймплеем и сочной визуальной подачей.</p>
+      <div class="hero-cta">
+        <a href="#footer-cta" class="btn btn-primary">
+          Обсудить проект
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#projects" class="btn btn-secondary">
+          ▶ Смотреть шоурил
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-char-wrap">
+        <!-- Rotating rings -->
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+
+        <!-- Stylized space warrior SVG -->
+        <div class="hero-char">
+          <svg viewBox="0 0 360 520" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="bodyGrad" cx="50%" cy="40%" r="50%">
+                <stop offset="0%" stop-color="#c0d8e8"/>
+                <stop offset="100%" stop-color="#2a4a6a"/>
+              </radialGradient>
+              <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#00e5a0" stop-opacity="0.8"/>
+                <stop offset="100%" stop-color="#00e5a0" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="glow-filter">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <linearGradient id="swordGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#a0c0d0"/>
+                <stop offset="100%" stop-color="#304060"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Ground glow -->
+            <ellipse cx="180" cy="510" rx="100" ry="12" fill="url(#glowGrad)" opacity="0.5"/>
+
+            <!-- Legs -->
+            <rect x="140" y="370" width="38" height="100" rx="8" fill="url(#bodyGrad)"/>
+            <rect x="182" y="370" width="38" height="100" rx="8" fill="url(#bodyGrad)"/>
+            <!-- Knee pads -->
+            <rect x="138" y="400" width="42" height="22" rx="6" fill="#3a6080"/>
+            <rect x="180" y="400" width="42" height="22" rx="6" fill="#3a6080"/>
+            <!-- Boots -->
+            <rect x="133" y="455" width="48" height="55" rx="6" fill="#1a3050"/>
+            <rect x="176" y="455" width="48" height="55" rx="6" fill="#1a3050"/>
+
+            <!-- Torso -->
+            <rect x="125" y="230" width="110" height="150" rx="14" fill="url(#bodyGrad)"/>
+            <!-- Chest plate -->
+            <path d="M135 240 L225 240 L230 300 L180 320 L130 300 Z" fill="#3a6080" opacity="0.7"/>
+            <!-- Chest detail lines -->
+            <line x1="180" y1="250" x2="180" y2="315" stroke="#00e5a0" stroke-width="1.5" opacity="0.6"/>
+            <line x1="148" y1="265" x2="212" y2="265" stroke="#00e5a0" stroke-width="1" opacity="0.4"/>
+            <!-- DH logo on chest -->
+            <text x="180" y="295" text-anchor="middle" font-family="Orbitron,monospace" font-size="14" font-weight="700" fill="#00e5a0" opacity="0.9">DH</text>
+
+            <!-- Left Arm -->
+            <rect x="60" y="240" width="66" height="36" rx="10" fill="url(#bodyGrad)"/>
+            <rect x="40" y="275" width="42" height="90" rx="8" fill="url(#bodyGrad)"/>
+            <!-- Shoulder pad left -->
+            <ellipse cx="93" cy="240" rx="30" ry="16" fill="#3a6080"/>
+            <!-- Glove left -->
+            <rect x="38" y="355" width="46" height="28" rx="6" fill="#1a3050"/>
+
+            <!-- Right Arm -->
+            <rect x="234" y="240" width="66" height="36" rx="10" fill="url(#bodyGrad)"/>
+            <rect x="278" y="275" width="42" height="90" rx="8" fill="url(#bodyGrad)"/>
+            <!-- Shoulder pad right -->
+            <ellipse cx="267" cy="240" rx="30" ry="16" fill="#3a6080"/>
+            <!-- Glove right -->
+            <rect x="276" y="355" width="46" height="28" rx="6" fill="#1a3050"/>
+
+            <!-- Sword on back -->
+            <rect x="215" y="80" width="12" height="180" rx="4" fill="url(#swordGrad)" transform="rotate(-12 215 80)"/>
+            <rect x="200" y="82" width="8" height="140" rx="2" fill="#00c8ff" opacity="0.5" filter="url(#glow-filter)" transform="rotate(-12 200 82)"/>
+            <rect x="196" y="210" width="32" height="10" rx="3" fill="#304060" transform="rotate(-12 196 210)"/>
+
+            <!-- Neck -->
+            <rect x="165" y="200" width="30" height="40" rx="6" fill="url(#bodyGrad)"/>
+
+            <!-- Head / Helmet -->
+            <ellipse cx="180" cy="175" rx="62" ry="70" fill="url(#bodyGrad)"/>
+            <!-- Helmet visor -->
+            <path d="M135 165 Q180 130 225 165 L222 195 Q180 220 138 195 Z" fill="#081828" opacity="0.9"/>
+            <!-- Visor glow -->
+            <path d="M140 168 Q180 135 220 168 L218 192 Q180 215 142 192 Z" fill="none" stroke="#00e5a0" stroke-width="1.5" opacity="0.7"/>
+            <!-- Visor reflection lines -->
+            <line x1="152" y1="175" x2="175" y2="195" stroke="#00e5a0" stroke-width="0.8" opacity="0.3"/>
+            <line x1="165" y1="165" x2="185" y2="190" stroke="#00c8ff" stroke-width="0.6" opacity="0.2"/>
+            <!-- Eye glow -->
+            <ellipse cx="180" cy="178" rx="22" ry="10" fill="#001a10" opacity="0.8"/>
+            <ellipse cx="180" cy="178" rx="18" ry="7" fill="#00e5a0" opacity="0.15"/>
+            <line x1="155" y1="178" x2="205" y2="178" stroke="#00e5a0" stroke-width="2" opacity="0.6" filter="url(#glow-filter)"/>
+            <!-- Helmet antenna -->
+            <line x1="180" y1="108" x2="180" y2="88" stroke="#00e5a0" stroke-width="2"/>
+            <circle cx="180" cy="85" r="5" fill="#00e5a0" filter="url(#glow-filter)"/>
+            <!-- Helmet details -->
+            <line x1="120" y1="160" x2="120" y2="195" stroke="#3a6080" stroke-width="3"/>
+            <line x1="240" y1="160" x2="240" y2="195" stroke="#3a6080" stroke-width="3"/>
+            <!-- Ear pieces -->
+            <rect x="113" y="168" rx="4" width="14" height="24" fill="#1a3050"/>
+            <rect x="233" y="168" rx="4" width="14" height="24" fill="#1a3050"/>
+
+            <!-- Glowing accent lines on suit -->
+            <line x1="155" y1="240" x2="155" y2="375" stroke="#00e5a0" stroke-width="1" opacity="0.3"/>
+            <line x1="205" y1="240" x2="205" y2="375" stroke="#00e5a0" stroke-width="1" opacity="0.3"/>
+            <!-- Belt -->
+            <rect x="125" y="360" width="110" height="18" rx="4" fill="#1a3050"/>
+            <rect x="167" y="358" width="26" height="22" rx="4" fill="#3a6080"/>
+            <!-- Belt buckle detail -->
+            <text x="180" y="372" text-anchor="middle" font-family="Orbitron,monospace" font-size="7" fill="#00e5a0">DH</text>
+          </svg>
+        </div>
+
+        <!-- Floating icon cards -->
+        <div class="hero-icons">
+          <div class="hero-icon-card">
+            <span class="icon-emoji">🎮</span>
+            <span class="icon-label">Mobile<br>Игры</span>
+          </div>
+          <div class="hero-icon-card">
+            <span class="icon-emoji">🥽</span>
+            <span class="icon-label">VR / XR<br>Проекты</span>
+          </div>
+          <div class="hero-icon-card">
+            <span class="icon-emoji">🚀</span>
+            <span class="icon-label">Полный цикл<br>разработки</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ STATS BAR ══ -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="shuriken">✦</div>
+    <div class="stat-item">
+      <div class="stat-number">6+</div>
+      <div class="stat-label">Лет опыта</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">25+</div>
+      <div class="stat-label">Реализованных<br>проектов</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">15M+</div>
+      <div class="stat-label">Скачиваний<br>наших игр</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">30+</div>
+      <div class="stat-label">Специалистов<br>в команде</div>
+    </div>
+    <div class="shuriken" style="animation-direction: reverse;">✦</div>
+  </div>
+</div>
+
+<!-- ══ PROJECTS ══ -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="projects-controls">
+      <div class="section-header" style="text-align:left; margin-bottom:0;">
+        <p style="font-size:11px; font-weight:700; letter-spacing:0.25em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">Наши</p>
+        <h2 class="section-title">ПРОЕКТЫ</h2>
+        <div class="accent-line" style="margin:12px 0 0;"></div>
+      </div>
+      <div class="arrow-btns">
+        <button class="arrow-btn" aria-label="Назад">←</button>
+        <button class="arrow-btn" aria-label="Вперед">→</button>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Card 1: Sled Hockey -->
+      <div class="project-card">
+        <div class="project-thumb thumb-sled">
+          <div class="thumb-deco">
+            <div class="deco-sled-circle"></div>
+          </div>
+          <div class="project-title-overlay" style="color:#4a90e2; -webkit-text-stroke: 1px #4a90e2; color: transparent;">
+            SLED<br>HOCKEY
+          </div>
+          <div class="project-thumb-label label-sports">Sports</div>
+        </div>
+        <div class="project-body">
+          <div class="project-genre">Динамичный аркадный хоккей</div>
+          <p class="project-desc">С уникальной механикой управления и мультиплеером.</p>
+          <div class="project-footer">
+            <div class="platform-icons"><span>🍎</span><span>🤖</span></div>
+            <a href="#" class="project-arrow">→</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Project Genesis -->
+      <div class="project-card">
+        <div class="project-thumb thumb-genesis">
+          <div class="thumb-deco">
+            <div class="deco-genesis-lines"></div>
+          </div>
+          <div class="project-title-overlay" style="color: transparent; -webkit-text-stroke: 1px #c870ff; font-size: 36px;">
+            PROJECT<br>GENESIS
+          </div>
+          <div class="project-thumb-label label-rpg">RPG / Survival</div>
+        </div>
+        <div class="project-body">
+          <div class="project-genre">XR RPG с глубокой историей</div>
+          <p class="project-desc">Открытый мир с магией и элементами выживания.</p>
+          <div class="project-footer">
+            <div class="platform-icons"><span>🥽</span><span>🎮</span></div>
+            <a href="#" class="project-arrow">→</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Mechanic Park -->
+      <div class="project-card">
+        <div class="project-thumb thumb-mechanic">
+          <div class="thumb-deco">
+            <div class="deco-mechanic-glow"></div>
+          </div>
+          <div class="project-title-overlay" style="color: transparent; -webkit-text-stroke: 1px #ff8c00; font-size: 40px;">
+            MECHANIC<br>PARK
+          </div>
+          <div class="project-thumb-label label-sim">Simulator</div>
+        </div>
+        <div class="project-body">
+          <div class="project-genre">Симулятор управления парком</div>
+          <p class="project-desc">Аттракционы с реалистичной физикой.</p>
+          <div class="project-footer">
+            <div class="platform-icons"><span>🍎</span><span>🤖</span></div>
+            <a href="#" class="project-arrow">→</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW WE WORK ══ -->
+<section id="how">
+  <div class="section-inner">
+    <div class="section-header">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.25em; text-transform:uppercase; color:var(--muted); margin-bottom:8px;">Как мы</p>
+      <h2 class="section-title"><span class="accent">РАБОТАЕМ</span></h2>
+      <div class="accent-line"></div>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-item">
+        <div class="step-num">01</div>
+        <span class="step-icon">💬</span>
+        <div class="step-name">Обсуждение</div>
+        <p class="step-desc">Изучаем идею и требования</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">02</div>
+        <span class="step-icon">📐</span>
+        <div class="step-name">Планирование</div>
+        <p class="step-desc">Прорабатываем механику и дизайн</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">03</div>
+        <span class="step-icon">⌨️</span>
+        <div class="step-name">Разработка</div>
+        <p class="step-desc">Создаём игру и контент</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">04</div>
+        <span class="step-icon">🔬</span>
+        <div class="step-name">Тестирование</div>
+        <p class="step-desc">Проверяем, полируем и улучшаем</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">05</div>
+        <span class="step-icon">🚀</span>
+        <div class="step-name">Запуск</div>
+        <p class="step-desc">Релиз и поддержка проекта</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER CTA ══ -->
+<div id="footer-cta">
+  <div class="footer-cta-inner">
+
+    <div class="cta-left">
+      <h2 class="cta-heading">
+        Готовы создать<br>что-то <span class="accent-stroke">легендарное?</span>
+      </h2>
+      <p class="cta-sub">Давайте обсудим ваш проект!</p>
+      <a href="mailto:hello@digitalhunters.studio" class="btn btn-primary">
+        Связаться с нами
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="cta-middle">
+      <div class="footer-logo">
+        <div class="footer-logo-icon"><span>DH</span></div>
+        <div class="footer-logo-text">Digital Hunters<br><small>Studio</small></div>
+      </div>
+      <p class="footer-tagline">Создаём игры, в которые хочется играть.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">t</a>
+        <a href="#" class="social-link">in</a>
+        <a href="#" class="social-link">vk</a>
+        <a href="#" class="social-link">yt</a>
+      </div>
+    </div>
+
+    <div class="cta-right">
+      <div class="contact-heading">Контакты</div>
+      <ul class="contact-list">
+        <li>
+          <span class="icon">✉</span>
+          hello@digitalhunters.studio
+        </li>
+        <li>
+          <span class="icon">📞</span>
+          +7 (999) 123 45 67
+        </li>
+        <li>
+          <span class="icon">📍</span>
+          Москва, Россия
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="bottom-bar" style="max-width:100%; border-top:1px solid var(--border);">
+    <span>© 2024 Digital Hunters. Все права защищены.</span>
+    <div class="bottom-links">
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Условия использования</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
